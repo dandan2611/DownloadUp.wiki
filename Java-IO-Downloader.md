@@ -6,7 +6,7 @@ This downloader uses Java IO to download files from internet. It can be paused o
 
 Basic code example
 
-`
+```Java
 // Create the downloader (downloads 10mio file)
 // JIODownloader(fileUrl, outputFile, async)
 final JIODownloader jioDownloader = new JIODownloader("http://ovh.net/files/10Mio.dat", new File("10mio-jio.dat"), false);
@@ -19,4 +19,4 @@ jioDownloader.download() // !!! Throws IOException
 
 // Dispose download after completion (memory cleaning)
 jioDownloader.dispose()
-`
+```
