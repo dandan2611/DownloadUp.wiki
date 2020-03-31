@@ -1,5 +1,3 @@
-# Java IO Downloader
-
 [Java IO official documentation](https://docs.oracle.com/javase/8/docs/api/java/io/package-summary.html)
 
 This downloader uses Java IO to download files from internet. It can be paused or stopped whenever you want and it supports async !
