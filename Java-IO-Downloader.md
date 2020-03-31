@@ -10,11 +10,13 @@ Basic code example
 final JIODownloader jioDownloader = new JIODownloader("http://ovh.net/files/10Mio.dat", new File("10mio-jio.dat"), false);
 
 // Prepare downloader (buffers and url)
-jioDownloader.prepare() // !!! Throws IOException
+jioDownloader.prepare(); // !!! Throws IOException
 
 // Start downloading
-jioDownloader.download() // !!! Throws IOException
+jioDownloader.download(); // !!! Throws IOException
+
+// CODE BLOCKING UNTIL DOWNLOAD FINISH IF NOT ASYNC
 
 // Dispose download after completion (memory cleaning)
-jioDownloader.dispose()
+jioDownloader.dispose(); // DO NOT USE NOW IF ASYNC (see DownloadHooks)
 ```
