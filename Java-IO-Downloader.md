@@ -18,5 +18,5 @@ jioDownloader.download(); // !!! Throws IOException
 // CODE BLOCKING UNTIL DOWNLOAD FINISH IF NOT ASYNC
 
 // Dispose download after completion (memory cleaning)
-jioDownloader.dispose(); // DO NOT USE NOW IF ASYNC (see DownloadHooks)
+jioDownloader.dispose(); // DO NOT USE NOW IF ASYNC (see Hooks)
 ```
