@@ -48,7 +48,7 @@ public class MyBasicHook extends DownloaderHook {
 ```
 
 ## Adding hooks to downloader
-Adding hook class to downloader is very simple, you just have to call the setHook(...) method !
+Adding hook class to downloader is very simple, you just have to call the `setHook(...)` method !
 
 ## If you have a async downloader
 We recommend disposing downloaders after using them, if you are using a async downloader, you can dispose it in the "onDownloadFinished" hook
